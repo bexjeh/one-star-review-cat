@@ -1,3 +1,4 @@
+# The verdict comes from the box, not the chair: comfort beats price every time.
 import os
 
 REVIEW = "He bought a $400 chair. I sleep in the box it came in. One star."
